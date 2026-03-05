@@ -1,0 +1,90 @@
+﻿@{
+    Layout = null;
+}
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <title>Small Box · Login</title>
+
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                pizarra: "#0F172A",
+                esmeralda: "#059669",
+                menta: "#34D399",
+                suave: "#F0FDF4",
+                grisfrio: "#F8FAFC",
+                azulinfo: "#3B82F6",
+              }
+            }
+          }
+        }
+    </script>
+</head>
+
+<body class="min-h-screen bg-pizarra flex items-center justify-center p-5">
+    <div class="w-full max-w-md">
+        <!-- Brand -->
+        <div class="flex items-center justify-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-esmeralda flex items-center justify-center text-white">
+                <i class="bi bi-box-seam text-xl"></i>
+            </div>
+            <div class="text-white">
+                <div class="text-2xl font-extrabold leading-tight">Small Box</div>
+            </div>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-white/95 border border-white/10 rounded-2xl shadow-2xl p-6 md:p-7">
+            <div class="mb-5">
+                <h1 class="text-2xl font-extrabold text-slate-900">Iniciar sesión</h1>
+            </div>
+
+            <form method="post" asp-action="Login" class="space-y-4">
+                @Html.AntiForgeryToken()
+
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Correo</label>
+                    <div class="mt-2 flex items-center gap-2 bg-white border rounded-xl px-3 py-2">
+                        <i class="bi bi-envelope text-slate-400"></i>
+                        <input name="email" type="email" autocomplete="username"
+                               placeholder="admin@smallbox.sv"
+                               class="w-full outline-none text-sm" />
+                    </div>
+                </div>
+
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Contraseña</label>
+                    <div class="mt-2 flex items-center gap-2 bg-white border rounded-xl px-3 py-2">
+                        <i class="bi bi-lock text-slate-400"></i>
+                        <input name="password" type="password" autocomplete="current-password"
+                               placeholder="••••••••"
+                               class="w-full outline-none text-sm" />
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between text-sm">
+                    <label class="flex items-center gap-2 text-slate-600">
+                        <input type="checkbox" class="rounded border-slate-300" />
+                        Recordarme
+                    </label>
+                    <a href="#" class="font-semibold text-esmeralda hover:opacity-80">
+                        ¿Olvidaste tu contraseña?
+                    </a>
+                </div>
+
+                <button class="w-full bg-esmeralda hover:opacity-95 text-white font-extrabold py-3 rounded-xl inline-flex items-center justify-center gap-2">
+                         Entrar
+                </button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

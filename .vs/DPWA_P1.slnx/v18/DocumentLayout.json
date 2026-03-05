@@ -1,0 +1,603 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\shared\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\shared\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\panel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\panel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\clientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\clientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\clientes\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\clientes\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\clientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\clientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\controllers\\panelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:controllers\\panelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\controllers\\envioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:controllers\\envioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\clientes\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\clientes\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\panel\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\panel\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\helpers\\adminguard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:helpers\\adminguard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\viewmodels\\admindashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:viewmodels\\admindashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gisse\\Desktop\\DPWA_P1\\Migrations\\20260304095340_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260304095340_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\migrations\\20260304101111_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:migrations\\20260304101111_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\historialestadoenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\historialestadoenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\metodopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\metodopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\paquete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\paquete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\envio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\envio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\estadoenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\estadoenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\sucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\sucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\departamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\departamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\destinatario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\destinatario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|c:\\users\\gisse\\desktop\\dpwa_p1\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0E455D-1633-3B1D-6D1C-6DFF57718B0D}|DPWA_P1.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T07:03:50.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EnviosController.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\EnviosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EnviosController.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\EnviosController.cs",
+              "RelativeToolTip": "Controllers\\EnviosController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:13:05.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Panel\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Panel\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Panel\\Index.cshtml.cs",
+              "RelativeToolTip": "Views\\Panel\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T05:50:54.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Clientes\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Delete.cshtml.cs",
+              "RelativeToolTip": "Views\\Clientes\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T01:27:34.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Clientes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Clientes\\Delete.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwCcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T00:49:05.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T00:16:02.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Clientes\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Edit.cshtml.cs",
+              "RelativeToolTip": "Views\\Clientes\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T23:16:03.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Clientes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Clientes\\Edit.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T22:53:11.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Clientes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Create.cshtml",
+              "RelativeToolTip": "Views\\Clientes\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAGQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T22:52:41.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Clientes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Clientes\\Index.cshtml",
+              "RelativeToolTip": "Views\\Clientes\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAQwD8AAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T22:51:55.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:50:48.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminGuard.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Helpers\\AdminGuard.cs",
+              "RelativeDocumentMoniker": "Helpers\\AdminGuard.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Helpers\\AdminGuard.cs",
+              "RelativeToolTip": "Helpers\\AdminGuard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:47:47.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminDashboardVm.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\ViewModels\\AdminDashboardVm.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AdminDashboardVm.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\ViewModels\\AdminDashboardVm.cs",
+              "RelativeToolTip": "ViewModels\\AdminDashboardVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:05:49.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T10:32:19.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Panel\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Panel\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Panel\\Index.cshtml",
+              "RelativeToolTip": "Views\\Panel\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T10:30:20.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Shared\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Login.cshtml",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Views\\Shared\\Login.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Login.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T10:28:44.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PanelController.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\PanelController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PanelController.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\PanelController.cs",
+              "RelativeToolTip": "Controllers\\PanelController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAA7wDMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:27:22.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:26:30.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260304101111_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Migrations\\20260304101111_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260304101111_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Migrations\\20260304101111_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260304101111_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T10:11:11.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260304095340_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Migrations\\20260304095340_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260304095340_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Migrations\\20260304095340_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260304095340_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:53:40.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-04T09:52:36.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:52:18.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:51:24.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HistorialEstadoEnvio.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\HistorialEstadoEnvio.cs",
+              "RelativeDocumentMoniker": "Models\\HistorialEstadoEnvio.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\HistorialEstadoEnvio.cs",
+              "RelativeToolTip": "Models\\HistorialEstadoEnvio.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:50:44.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Pago.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Pago.cs",
+              "RelativeDocumentMoniker": "Models\\Pago.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Pago.cs",
+              "RelativeToolTip": "Models\\Pago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:49:50.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MetodoPago.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\MetodoPago.cs",
+              "RelativeDocumentMoniker": "Models\\MetodoPago.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\MetodoPago.cs",
+              "RelativeToolTip": "Models\\MetodoPago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:49:07.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Paquete.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Paquete.cs",
+              "RelativeDocumentMoniker": "Models\\Paquete.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Paquete.cs",
+              "RelativeToolTip": "Models\\Paquete.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:48:23.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Envio.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Envio.cs",
+              "RelativeDocumentMoniker": "Models\\Envio.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Envio.cs",
+              "RelativeToolTip": "Models\\Envio.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:47:48.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EstadoEnvio.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\EstadoEnvio.cs",
+              "RelativeDocumentMoniker": "Models\\EstadoEnvio.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\EstadoEnvio.cs",
+              "RelativeToolTip": "Models\\EstadoEnvio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:47:01.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Sucursal.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Sucursal.cs",
+              "RelativeDocumentMoniker": "Models\\Sucursal.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Sucursal.cs",
+              "RelativeToolTip": "Models\\Sucursal.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:45:08.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Departamento.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Departamento.cs",
+              "RelativeDocumentMoniker": "Models\\Departamento.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Departamento.cs",
+              "RelativeToolTip": "Models\\Departamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:41:30.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Rol.cs",
+              "RelativeDocumentMoniker": "Models\\Rol.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Rol.cs",
+              "RelativeToolTip": "Models\\Rol.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:38:27.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Cliente.cs",
+              "RelativeToolTip": "Models\\Cliente.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:38:18.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Destinatario.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Destinatario.cs",
+              "RelativeDocumentMoniker": "Models\\Destinatario.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Destinatario.cs",
+              "RelativeToolTip": "Models\\Destinatario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:38:08.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\gisse\\Desktop\\DPWA_P1\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:37:56.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

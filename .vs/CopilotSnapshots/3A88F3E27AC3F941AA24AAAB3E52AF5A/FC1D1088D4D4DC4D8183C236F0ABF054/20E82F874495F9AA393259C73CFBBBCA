@@ -1,0 +1,31 @@
+﻿@model Envio
+@{
+    Layout = null;
+}
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Detalle envío</title>
+</head>
+
+<body class="bg-[#F8FAFC] p-6">
+    <div class="max-w-3xl mx-auto bg-white border rounded-2xl p-5">
+        <div class="flex justify-between items-center">
+            <h1 class="text-xl font-extrabold">Detalle</h1>
+            <a class="px-3 py-2 rounded-xl border" href="/Envios/Index">Volver</a>
+        </div>
+
+        <div class="mt-4 space-y-2">
+            <div><b>Código:</b> @Model.CodigoSeguimiento</div>
+            <div><b>Cliente:</b> @Model.Cliente?.Nombre</div>
+            <div><b>Destinatario:</b> @Model.Destinatario?.Nombre</div>
+            <div><b>Estado:</b> @Model.EstadoEnvio?.NombreEstado</div>
+            <div><b>Costo:</b> $@Model.Costo</div>
+        </div>
+    </div>
+</body>
+</html>

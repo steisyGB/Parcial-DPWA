@@ -1,0 +1,216 @@
+﻿@model DPWA_P1.ViewModels.AdminDashboardVm
+@{
+    Layout = null;
+    var user = Context.Session.GetString("UserName") ?? "Admin";
+    string today = DateTime.Now.ToString("dddd, dd 'de' MMMM yyyy", new System.Globalization.CultureInfo("es-ES"));
+}
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <title>Small Box · Admin</title>
+
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                pizarra: "#0F172A",
+                esmeralda: "#059669",
+                menta: "#34D399",
+                suave: "#F0FDF4",
+                grisfrio: "#F8FAFC",
+                azulinfo: "#3B82F6",
+              }
+            }
+          }
+        }
+    </script>
+</head>
+
+<body class="bg-grisfrio min-h-screen">
+    <div class="flex min-h-screen">
+
+        <!-- Sidebar -->
+        <aside class="w-72 bg-pizarra text-white hidden md:flex flex-col">
+            <div class="p-6 border-b border-white/10">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-xl bg-esmeralda flex items-center justify-center">
+                        <i class="bi bi-box-seam text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-extrabold leading-tight">Small Box</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-4 text-xs text-white/40 tracking-widest">PRINCIPAL</div>
+            <nav class="px-4 space-y-2">
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-menta/10 text-menta font-semibold">
+                    <i class="bi bi-grid"></i> Dashboard
+                </a>
+
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-white/5 text-white/85"
+                   href="/Clientes/Index">
+                    <i class="bi bi-people"></i> Clientes
+                </a>
+            </nav>
+
+
+            <div class="mt-auto p-6 border-t border-white/10">
+                <div class="text-sm text-white/70 mb-3">Sesión: <b class="text-white">@user</b></div>
+                <form method="post" action="/Auth/Logout">
+                    @Html.AntiForgeryToken()
+                    <button class="w-full bg-esmeralda hover:opacity-95 text-white font-bold py-3 rounded-xl">
+                        Cerrar sesión
+                    </button>
+                </form>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <main class="flex-1 p-5 md:p-8">
+            <!-- Topbar -->
+            <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+                <div>
+                    <div class="text-2xl font-extrabold text-slate-900">Dashboard</div>
+                    <div class="text-slate-500">@today</div>
+                </div>
+
+                <div class="flex gap-2 items-center">
+                    <form method="get" class="flex items-center bg-white border rounded-xl px-3 py-2 w-full md:w-[360px]">
+                        <i class="bi bi-search text-slate-400 mr-2"></i>
+                        <input name="q" value="@Model.Query" class="w-full outline-none text-sm"
+                               placeholder="Buscar envío, cliente..." />
+                    </form>
+
+                    <button class="hidden md:flex w-11 h-11 items-center justify-center bg-white border rounded-xl">
+                        <i class="bi bi-bell text-slate-500"></i>
+                    </button>
+
+                    <a href="/Envios/Create" class="bg-esmeralda text-white font-bold px-4 py-3 rounded-xl">
+                        + Nuevo Envío
+                    </a>
+                </div>
+            </div>
+
+            <!-- KPIs -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mt-6">
+                <div class="bg-white border rounded-2xl p-5 shadow-sm">
+                    <div class="flex justify-between items-start">
+                        <div class="text-xs tracking-widest text-slate-500 font-bold">TOTAL ENVÍOS</div>
+                        <div class="w-10 h-10 rounded-xl bg-menta/20 flex items-center justify-center">
+                            <i class="bi bi-box text-esmeralda"></i>
+                        </div>
+                    </div>
+                    <div class="text-5xl font-extrabold mt-2 text-slate-900">@Model.TotalEnvios</div>
+                    <div class="text-sm text-slate-500 mt-1">Sistema completo</div>
+                </div>
+
+                <div class="bg-white border rounded-2xl p-5 shadow-sm">
+                    <div class="flex justify-between items-start">
+                        <div class="text-xs tracking-widest text-slate-500 font-bold">EN TRÁNSITO</div>
+                        <div class="w-10 h-10 rounded-xl bg-azulinfo/15 flex items-center justify-center">
+                            <i class="bi bi-clock text-azulinfo"></i>
+                        </div>
+                    </div>
+                    <div class="text-5xl font-extrabold mt-2 text-slate-900">@Model.EnTransito</div>
+                    <div class="text-sm text-slate-500 mt-1">Estado: En Ruta</div>
+                </div>
+
+                <div class="bg-white border rounded-2xl p-5 shadow-sm">
+                    <div class="flex justify-between items-start">
+                        <div class="text-xs tracking-widest text-slate-500 font-bold">ENTREGADOS</div>
+                        <div class="w-10 h-10 rounded-xl bg-esmeralda/15 flex items-center justify-center">
+                            <i class="bi bi-check2 text-esmeralda"></i>
+                        </div>
+                    </div>
+                    <div class="text-5xl font-extrabold mt-2 text-slate-900">@Model.Entregados</div>
+                    <div class="text-sm text-slate-500 mt-1">Estado: Entregado</div>
+                </div>
+
+            </div>
+
+            <!-- Tabla -->
+            <div class="bg-white border rounded-2xl mt-6 shadow-sm">
+                <div class="p-5 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+                    <div>
+                        <div class="text-xl font-extrabold text-slate-900">Envíos Recientes</div>
+                        <div class="text-slate-500 text-sm">Mostrando @Model.Mostrando de @Model.TotalRegistros registros</div>
+                    </div>
+
+                    <div class="flex gap-2">
+                        <button class="px-4 py-2 rounded-xl border text-slate-700 font-semibold">
+                            <i class="bi bi-funnel"></i> Filtrar
+                        </button>
+                        <button class="px-4 py-2 rounded-xl border text-slate-700 font-semibold">
+                            Exportar
+                        </button>
+                        <a href="/Envios/Create" class="px-4 py-2 rounded-xl bg-esmeralda text-white font-bold">
+                            + Nuevo
+                        </a>
+                    </div>
+                </div>
+
+                <div class="overflow-auto">
+                    <table class="w-full text-sm">
+                        <thead class="text-slate-500">
+                            <tr class="border-t border-b">
+                                <th class="text-left px-5 py-3">ID / CÓDIGO</th>
+                                <th class="text-left px-5 py-3">REMITENTE</th>
+                                <th class="text-left px-5 py-3">DESTINATARIO</th>
+                                <th class="text-left px-5 py-3">DEPARTAMENTO</th>
+                                <th class="text-left px-5 py-3">ESTADO</th>
+                                <th class="text-left px-5 py-3">PAGO</th>
+                                <th class="text-left px-5 py-3">ACCIONES</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            @foreach (var e in Model.Envios)
+                            {
+                                string estadoBg = "bg-slate-100 text-slate-700";
+                                if (e.Estado == "En Ruta") estadoBg = "bg-orange-100 text-orange-700";
+                                else if (e.Estado == "Entregado") estadoBg = "bg-emerald-100 text-emerald-700";
+                                else if (e.Estado == "En Recolección") estadoBg = "bg-purple-100 text-purple-700";
+                                else if (e.Estado == "Creado") estadoBg = "bg-blue-100 text-blue-700";
+
+                                string pagoBg = e.PagoEstado == "Pagado"
+                                ? "bg-emerald-100 text-emerald-700"
+                                : "bg-orange-100 text-orange-700";
+
+                                <tr class="border-b">
+                                    <td class="px-5 py-4">
+                                        <div class="font-extrabold text-esmeralda">#@e.EnvioId.ToString("D5")</div>
+                                        <div class="text-slate-500 text-xs">@e.CodigoSeguimiento</div>
+                                    </td>
+                                    <td class="px-5 py-4 font-semibold">@e.Remitente</td>
+                                    <td class="px-5 py-4 font-semibold">@e.Destinatario</td>
+                                    <td class="px-5 py-4">@e.Departamento</td>
+                                    <td class="px-5 py-4">
+                                        <span class="px-3 py-1 rounded-full text-xs font-bold @estadoBg">@e.Estado</span>
+                                    </td>
+                                    <td class="px-5 py-4">
+                                        <span class="px-3 py-1 rounded-full text-xs font-bold @pagoBg">@e.PagoEstado</span>
+                                    </td>
+                                    <td class="px-5 py-4">
+                                        <a class="px-3 py-2 rounded-xl border font-semibold text-slate-700"
+                                           href="/Envios/Details/@e.EnvioId">Ver</a>
+
+                                        <a class="px-3 py-2 rounded-xl bg-azulinfo text-white font-bold"
+                                           href="/Envios/CambiarEstado/@e.EnvioId">Estado</a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

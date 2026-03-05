@@ -1,0 +1,192 @@
+﻿using DPWA_P1.Data;
+using DPWA_P1.Helpers;
+using DPWA_P1.Models;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.EntityFrameworkCore;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace DPWA_P1.Controllers
+{
+    public class EnviosController : Controller
+    {
+        private readonly AppDbContext _db;
+        public EnviosController(AppDbContext db) => _db = db;
+
+        private bool IsAdmin() => HttpContext.Session.GetString("Role") == "Administrador";
+        private bool IsLogged() => HttpContext.Session.GetInt32("UserId") != null;
+
+        public async Task<IActionResult> Index(string? q)
+        {
+            var guard = AdminGuard.RequireAdmin(this);
+            if (guard != null) return guard;
+
+            q = (q ?? "").Trim();
+
+            var query = _db.Envios
+                .AsNoTracking()
+                .Include(e => e.Cliente)
+                .Include(e => e.Destinatario)
+                .Include(e => e.EstadoEnvio)
+                .Include(e => e.SucursalDestino).ThenInclude(s => s.Departamento)
+                .AsQueryable();
+
+            if (!string.IsNullOrWhiteSpace(q))
+            {
+                query = query.Where(e =>
+                    e.CodigoSeguimiento.Contains(q) ||
+                    e.Cliente.Nombre.Contains(q) ||
+                    e.Destinatario.Nombre.Contains(q));
+            }
+
+            var list = await query.OrderByDescending(e => e.FechaEnvio).Take(200).ToListAsync();
+            return View(list);
+        }
+
+        // GET: /Envios/Create
+        [HttpGet]
+        public async Task<IActionResult> Create()
+        {
+            var guard = AdminGuard.RequireAdmin(this);
+            if (guard != null) return guard;
+
+            ViewBag.Clientes = new SelectList(await _db.Clientes.AsNoTracking().ToListAsync(), "ClienteId", "Nombre");
+            ViewBag.Destinatarios = new SelectList(await _db.Destinatarios.AsNoTracking().ToListAsync(), "DestinatarioId", "Nombre");
+            ViewBag.Sucursales = new SelectList(await _db.Sucursales.AsNoTracking().ToListAsync(), "SucursalId", "Nombre");
+            ViewBag.Estados = new SelectList(await _db.EstadosEnvio.AsNoTracking().ToListAsync(), "EstadoId", "NombreEstado");
+
+            return View(new Envio { FechaEnvio = System.DateTime.Now });
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Create(Envio envio)
+        {
+            var guard = AdminGuard.RequireAdmin(this);
+            if (guard != null) return guard;
+
+            if (!ModelState.IsValid)
+            {
+                ViewBag.Clientes = new SelectList(await _db.Clientes.AsNoTracking().ToListAsync(), "ClienteId", "Nombre", envio.ClienteId);
+                ViewBag.Destinatarios = new SelectList(await _db.Destinatarios.AsNoTracking().ToListAsync(), "DestinatarioId", "Nombre", envio.DestinatarioId);
+                ViewBag.Sucursales = new SelectList(await _db.Sucursales.AsNoTracking().ToListAsync(), "SucursalId", "Nombre", envio.SucursalDestinoId);
+                ViewBag.Estados = new SelectList(await _db.EstadosEnvio.AsNoTracking().ToListAsync(), "EstadoId", "NombreEstado", envio.EstadoId);
+                return View(envio);
+            }
+
+            envio.CodigoSeguimiento = GenerateTrackingCode();
+            envio.FechaEnvio = System.DateTime.Now;
+
+            _db.Envios.Add(envio);
+            await _db.SaveChangesAsync();
+            return RedirectToAction("Index", "Panel");
+        }
+
+        // GET: /Envios/Edit/5
+        [HttpGet]
+        public async Task<IActionResult> Edit(int id)
+        {
+            var guard = AdminGuard.RequireAdmin(this);
+            if (guard != null) return guard;
+
+            var envio = await _db.Envios.FindAsync(id);
+            if (envio == null) return NotFound();
+
+            ViewBag.Sucursales = new SelectList(await _db.Sucursales.AsNoTracking().ToListAsync(), "SucursalId", "Nombre", envio.SucursalDestinoId);
+            ViewBag.Estados = new SelectList(await _db.EstadosEnvio.AsNoTracking().ToListAsync(), "EstadoId", "NombreEstado", envio.EstadoId);
+            ViewBag.Destinatarios = new SelectList(await _db.Destinatarios.AsNoTracking().ToListAsync(), "DestinatarioId", "Nombre", envio.DestinatarioId);
+            ViewBag.Clientes = new SelectList(await _db.Clientes.AsNoTracking().ToListAsync(), "ClienteId", "Nombre", envio.ClienteId);
+
+            return View(envio);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(int id, Envio model)
+        {
+            var guard = AdminGuard.RequireAdmin(this);
+            if (guard != null) return guard;
+            if (id != model.EnvioId) return BadRequest();
+
+            var envio = await _db.Envios.FindAsync(id);
+            if (envio == null) return NotFound();
+
+            if (!ModelState.IsValid)
+            {
+                ViewBag.Sucursales = new SelectList(await _db.Sucursales.AsNoTracking().ToListAsync(), "SucursalId", "Nombre", model.SucursalDestinoId);
+                ViewBag.Estados = new SelectList(await _db.EstadosEnvio.AsNoTracking().ToListAsync(), "EstadoId", "NombreEstado", model.EstadoId);
+                ViewBag.Destinatarios = new SelectList(await _db.Destinatarios.AsNoTracking().ToListAsync(), "DestinatarioId", "Nombre", model.DestinatarioId);
+                ViewBag.Clientes = new SelectList(await _db.Clientes.AsNoTracking().ToListAsync(), "ClienteId", "Nombre", model.ClienteId);
+                return View(model);
+            }
+
+            // Actualizar campos
+            envio.ClienteId = model.ClienteId;
+            envio.DestinatarioId = model.DestinatarioId;
+            envio.SucursalOrigenId = model.SucursalOrigenId;
+            envio.SucursalDestinoId = model.SucursalDestinoId;
+            envio.Costo = model.Costo;
+            envio.DireccionEntrega = model.DireccionEntrega;
+            envio.EstadoId = model.EstadoId;
+
+            await _db.SaveChangesAsync();
+            return RedirectToAction("Index", "Panel");
+        }
+
+        // GET: /Envios/Details/5
+        [HttpGet]
+        public async Task<IActionResult> Details(int id)
+        {
+            var guard = AdminGuard.RequireAdmin(this);
+            if (guard != null) return guard;
+
+            var envio = await _db.Envios
+                .Include(e => e.Cliente)
+                .Include(e => e.Destinatario)
+                .Include(e => e.EstadoEnvio)
+                .Include(e => e.SucursalDestino).ThenInclude(s => s.Departamento)
+                .FirstOrDefaultAsync(e => e.EnvioId == id);
+
+            if (envio == null) return NotFound();
+            return View(envio);
+        }
+
+        // GET: /Envios/Delete/5
+        [HttpGet]
+        public async Task<IActionResult> Delete(int id)
+        {
+            var guard = AdminGuard.RequireAdmin(this);
+            if (guard != null) return guard;
+
+            var envio = await _db.Envios
+                .Include(e => e.Cliente)
+                .Include(e => e.Destinatario)
+                .FirstOrDefaultAsync(e => e.EnvioId == id);
+
+            if (envio == null) return NotFound();
+            return View(envio);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> DeleteConfirmed(int id)
+        {
+            var guard = AdminGuard.RequireAdmin(this);
+            if (guard != null) return guard;
+
+            var envio = await _db.Envios.FindAsync(id);
+            if (envio == null) return NotFound();
+
+            _db.Envios.Remove(envio);
+            await _db.SaveChangesAsync();
+            return RedirectToAction("Index", "Panel");
+        }
+
+        private string GenerateTrackingCode()
+        {
+            return $"SB-{System.DateTime.UtcNow:yyyyMMddHHmmss}-{System.Guid.NewGuid().ToString().Substring(0,4)}";
+        }
+    }
+}

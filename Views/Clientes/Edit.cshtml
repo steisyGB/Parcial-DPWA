@@ -1,0 +1,111 @@
+﻿@model Cliente
+@{
+    Layout = null;
+}
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <title>Editar cliente</title>
+
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                pizarra: "#0F172A",
+                esmeralda: "#059669",
+                menta: "#34D399",
+                suave: "#F0FDF4",
+                grisfrio: "#F8FAFC",
+                azulinfo: "#3B82F6",
+              }
+            }
+          }
+        }
+    </script>
+</head>
+
+<body class="bg-grisfrio min-h-screen">
+    <main class="max-w-2xl mx-auto p-5 md:p-8">
+
+        <!-- Header -->
+        <div class="flex items-start gap-3">
+            <div class="w-12 h-12 rounded-2xl bg-azulinfo/15 flex items-center justify-center">
+                <i class="bi bi-pencil-square text-azulinfo text-xl"></i>
+            </div>
+        </div>
+
+        <!-- Card -->
+        <section class="bg-white border rounded-2xl mt-6 shadow-sm overflow-hidden">
+            <div class="p-5 border-b bg-slate-50/60">
+                <div class="flex items-center justify-between gap-3">
+                    <div>
+                        <div class="font-extrabold text-slate-900">Datos del cliente</div>
+                    </div>
+
+                    <span class="px-3 py-1 rounded-full text-xs font-bold bg-menta/20 text-pizarra">
+                        ID: @Model.ClienteId
+                    </span>
+                </div>
+            </div>
+
+            <form method="post" asp-action="Edit" asp-route-id="@Model.ClienteId" class="p-5 space-y-4">
+                @Html.AntiForgeryToken()
+
+                <!-- CLAVE -->
+                <input type="hidden" asp-for="ClienteId" />
+
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Nombre</label>
+                    <div class="mt-2 flex items-center gap-2 bg-white border rounded-xl px-3 py-2">
+                        <i class="bi bi-person text-slate-400"></i>
+                        <input asp-for="Nombre" class="w-full outline-none text-sm" placeholder="Nombre completo" />
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-sm font-bold text-slate-700">Teléfono</label>
+                        <div class="mt-2 flex items-center gap-2 bg-white border rounded-xl px-3 py-2">
+                            <i class="bi bi-telephone text-slate-400"></i>
+                            <input asp-for="Telefono" class="w-full outline-none text-sm" placeholder="+503 #### ####" />
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="text-sm font-bold text-slate-700">Email</label>
+                        <div class="mt-2 flex items-center gap-2 bg-white border rounded-xl px-3 py-2">
+                            <i class="bi bi-envelope text-slate-400"></i>
+                            <input asp-for="Email" class="w-full outline-none text-sm" placeholder="correo@ejemplo.com" />
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Dirección</label>
+                    <div class="mt-2 flex items-center gap-2 bg-white border rounded-xl px-3 py-2">
+                        <i class="bi bi-geo-alt text-slate-400"></i>
+                        <input asp-for="Direccion" class="w-full outline-none text-sm" placeholder="Colonia, calle, referencia..." />
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row gap-2 pt-2">
+                    <button class="w-full md:w-auto bg-esmeralda hover:opacity-95 text-white font-bold px-5 py-3 rounded-xl inline-flex items-center justify-center gap-2">
+                        <i class="bi bi-save2"></i> Guardar cambios
+                    </button>
+
+                    <a class="w-full md:w-auto text-center px-5 py-3 rounded-xl border bg-white hover:bg-slate-50 font-semibold text-slate-700 inline-flex items-center justify-center gap-2"
+                       href="/Clientes/Index">
+                        <i class="bi bi-arrow-left"></i> Volver
+                    </a>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
